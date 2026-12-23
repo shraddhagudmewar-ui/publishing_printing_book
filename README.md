@@ -5,7 +5,17 @@
 An end-to-end, enterprise-grade publishing house web application built with the **MERN** stack (MongoDB, Express.js, React 19 + Vite, Node.js). 
 
 ---
+## 🌐 Live Deployment
 
+**Live Website:** [Visit KA Group of Publications](https://ka-groups-frontend.onrender.com/)
+
+**Backend API:** [Backend Server](https://ka-groups-backend.onrender.com)
+
+**Health Check:** [Check API Status](https://ka-groups-backend.onrender.com/api/health)
+
+---
+
+An end-to-end, enterprise-grade publishing house web application built with the **MERN** stack (MongoDB, Express.js, React 19 + Vite, Node.js).
 ## 🎨 Brand Colour Palette
 - **Navbar background**: `#202020` (Charcoal, dark)
 - **Navbar accent border**: `#48779E` (Royal Blue, 2px bottom border)
